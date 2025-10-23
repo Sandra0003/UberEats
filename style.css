@@ -1,0 +1,1117 @@
+ @font-face {
+    font-family: "uber";
+    src: url("276edd4275dda838.woff2") format("woff2");
+}
+@font-face {
+    font-family: "uber2";
+    src: url("eee1724e2e5a8ebd.woff2") format("woff2");
+}
+@font-face {
+    font-family: "uber3";
+    src: url("14f73a3f74611002.woff2") format("woff2");
+}
+
+@font-face {
+    font-family:"desUber1" ;
+    src: url("KFOlCnqEu92Fr1MmEU9fBBc4AMP6lQ.woff2") format("woff2");
+}
+@font-face {
+    font-family: "desUber2";
+    src:url("KFOmCnqEu92Fr1Mu4mxKKTU1Kg.woff2")  format("woff2");
+}
+ 
+ 
+ body{
+    margin: 0;
+    height: 100%;
+    background-color: #fff;
+    color: black;
+    font-family: "uber2";
+
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+h1,h2,h3,h4,p{
+    margin: 0;
+}
+
+
+
+
+.topHead{
+    height: 48px;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 16px;
+    background: transparent;
+    display: flex;
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 0;
+    z-index: 1;
+}
+.topHead2{
+     height: 48px;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 16px;
+    background: transparent;
+    display: flex;
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 0;
+    z-index: 1;
+
+}
+.menubt{
+    margin-right: 10px;
+    margin-left: -6px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.menu{
+    width: 36px;
+    height: 36px;
+    background-color: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+    display: inline-flex;
+    justify-content: center;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 14px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.uber{
+    display: block;
+    height: 16px;
+    width: auto;
+    filter: unset;
+
+}
+.loginIcon{
+    margin-right: 12px;
+    background-color: #ffff;
+    min-width: 36px;
+    border-radius: 500px;
+    width: 36px;
+    height: 36px;
+    justify-content: center;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.04);
+    display: inline-flex;
+    line-height: 16px;
+    font-weight: 500;
+    align-items: center;
+
+}
+.login-i{
+    width: 16px;
+    height: 16px;
+
+}
+.signup{
+    padding: 8px 12px;
+    background: #000;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1) rgba(0, 0, 0, 0.04);
+    color: white;
+    border-radius: 500px;
+    height: 36px;
+    justify-content: center;
+    display: inline-flex;
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 14px;
+    align-items: center;
+}
+.belowDiv{
+    padding: 6px 16px 8px;
+    top: 46px;
+    z-index: 1;
+    right: 0;
+    left: 0;
+    position: absolute;
+}
+.below-sub-div{
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    display: flex;
+}
+.getride{
+    color: black;
+    margin-inline-start: 0px;
+    line-height: 20px;
+    gap: 8px;
+    font-weight: 500;
+    overflow: hidden;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+.getIcon{
+    width: 16px;
+    height: 16px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.mainDiv{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    justify-items: center;
+    background-color: #E2A257;
+    overflow: hidden;
+    align-items: center;
+    position: relative;
+}
+.bgimg{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.imgAbove-words{
+    top: 104px;
+    padding: 0 16px;
+    color: #000;
+    position: absolute;
+}
+.orderDet{
+    margin-bottom: 24px;
+    line-height: 44px;
+    font-weight: 700;
+    font-size: 36px;
+    font-family: "uber3";
+}
+.space{
+    height: 40vh;
+}
+.deliverAdd{
+    padding: 8px 0;
+    display: block;
+}
+/* .scrollClass{
+    z-index: 3;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    padding: 8px 16px;
+    box-shadow: rgb(243, 243, 243) 0px 0px 10px;
+    background-color: white;
+}
+.color{
+    background-color: #F3F3F3;
+    position: sticky;
+} */
+.deliver-main{
+    position: sticky;
+    padding-left: 4px;
+    box-shadow: inset 0px -1px 0px #F3F3F3;
+    height: 56px;
+    align-items: center;
+    top: 0;
+    display: flex;
+    background-color: white;
+
+}
+.location{
+    height: 24px;
+    margin: 12px;
+    width: 24px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.enterDel{
+    color: #4B4B4B;
+    line-height: 24px;
+    font-weight: normal;
+    font-size: 16px;
+    font-family: "uber";
+
+}
+.del-now{
+    margin-bottom: 16px;
+    box-shadow: inset 0px -1px 0px #F3F3F3;
+    background: white;
+    align-items: center;
+    display: flex;
+    
+}
+.del-now-main{
+    height: 56px;
+    background: white;
+    align-items: center;
+    color: #000;
+    display: flex;
+    width: 100%;
+}
+._4{
+    width: 4px;
+}
+.spacer{
+    height: 1px;
+    flex-shrink: 0;
+    margin: 0;
+
+}
+.clock-div{
+    flex-shrink: 0;
+    display: flex;
+    width: 48px;
+    justify-content: center;
+    height: 48px;
+    align-items: center;
+    display: flex;
+
+}
+.clockDiv-word{
+    flex-grow: 1;
+    justify-content: flex-start;
+    align-items: center;
+    display: flex;
+    height: 100%;
+    overflow: hidden;
+}
+.clock-word-only{
+    flex-grow: 1;
+    line-height: 20px;
+    font-weight: 500;
+    overflow: hidden;
+    font-size: 16px;
+    display: flex;
+    flex-direction: column;
+
+}
+.down{
+    width: 48px;
+    justify-content: center;
+    height: 48px;
+    align-items: center;
+    display: flex;
+}
+.search-Here{
+    border-radius: 8px;
+    padding: 12px 16px;
+    min-height: 56px;
+    font-size: 18px;
+    background-color: #000;
+    color: white;
+    cursor: pointer;
+    justify-content: center;
+    line-height: 24px;
+    font-weight: 500;
+    align-items: center;
+    width: 100%;
+    display: flex;
+
+}
+.orsignIn{
+    line-height: 16px;
+    font-weight: 500;
+    font-size: 14px;
+    margin-top: 24px;
+
+}
+.signin{
+    text-decoration: underline;
+    color: black;
+    cursor: pointer;
+    line-height: 16px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.f5{
+    height: 32px;
+}
+.mainGetApp{
+    padding: 16px 0 0 0;
+
+}
+.getAppOnly{
+    margin: 0 16px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+
+}
+.get-sub{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+}
+.getApp-word{
+    margin-bottom: 16px;
+    align-items: center;
+    display: flex; 
+}
+.uberSecond{
+    border-radius: 15%;
+    height: 64px;
+    width: 64px;
+    flex-shrink: 0;
+}
+._16{
+    width: 16px;
+}
+.get-p{
+    line-height: 28px;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "uber3";
+
+}
+.getapp-bt{
+    background: #F3F3F3;
+    border-radius: 8px;
+    padding: 12px 16px;
+    min-height: 56px;
+    font-size: 18px;
+    cursor: pointer;
+    justify-content: center;
+    font-weight: 500;
+    line-height: 24px;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    border: none;
+}
+.getbt-div{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-family: "uber2";
+    
+}
+.android{
+    height: 18px;
+    width: 18px;
+    
+}
+._8{
+    width: 8px;
+    height: 1px;
+    flex-shrink: 0;
+}
+.ev{
+    height: 48px;
+}
+.photosDiv{
+    margin: 0 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.pic-1{
+    height: auto;
+    margin-bottom: 4px;
+    width: 100%;
+}
+.main-head{
+    line-height: 32px;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "uber3";
+}
+.main-head-sub{
+    margin-top: 8px;
+    text-decoration: underline;
+    line-height: 20px;
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+}
+.below-pic-div{
+    height: 36px;
+}
+.cities,.countries{
+    margin: 0 16px;
+    display: flex;
+    flex-direction: column;
+}
+.cities-wordd{
+    line-height: 32px;
+    font-size: 24px;
+    font-weight: 700;
+    font-family: "uber";
+
+
+}
+.map{
+    margin: 16px 0px;
+    height: 360px;
+}
+.map-img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+.placesDiv{
+    display: grid;
+    gap: 16px 8px;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(6,1fr);
+    grid-auto-flow: column;
+
+}
+.cities-name{
+    line-height: 24px;
+    font-weight: normal;
+    font-size: 16px;
+    font-family: "uber";
+
+}
+.below-cities{
+    height: 24px;
+}
+.view-cities{
+    text-decoration: underline;
+    line-height: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    color: black;
+}
+.countries-name{
+    gap: 24px 8px;
+    display: grid;
+    margin-top: 24px;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(15,1fr);
+}
+
+.country-names{
+    line-height: 24px;
+    font-weight: normal;
+    font-size: 16px;
+    font-family: "uber";
+
+}
+#footer{
+    border-top: 1px solid #F3F3F3;
+    margin-top: 64px;
+    padding: 64px 16px 80px;
+    background-color: white;
+
+}
+.footer-uber{
+    margin-bottom: 48px;
+    height: 24px;
+    width: auto;
+
+}
+.appstoreDiv{
+    margin-bottom: 64px;
+
+}
+.appStore-sub{
+    gap: 16px;
+    display: flex;
+    flex-flow: row wrap;
+}
+.app{
+    width: auto;
+    height: 40;
+}
+.getHelpDiv{
+    margin-bottom: 64px;
+    display: flex;
+    flex-direction: column;
+    font-family: "uber";
+
+}
+.getHelp{
+    margin-bottom: 16px;
+    line-height: 24px;
+    font-weight: normal;
+    font-size: 16px;
+    color: #000;
+    display: flex;
+}
+.getHelp2{
+    margin-bottom: 0px;
+     line-height: 24px;
+    font-weight: normal;
+    font-size: 16px;
+    color: #000;
+    display: flex;
+}
+.english{
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    line-height: 24px;
+
+}
+.englishIcon{
+    width: 16px;
+    height: 16px;
+    line-height: 24px;
+}
+
+.hr{
+    background-color: #F3F3F3;
+    margin: 40px 0;
+    border: none;
+    height: 1px;
+}
+.footerLogos{
+    margin-bottom: 40px;
+    gap: 24px;
+    display: flex;
+    position: relative;
+    height: 20px;
+}
+.span-last{
+    margin: -1px;
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    clip: rect(1px, 1px, 1px, 1px);
+}
+.fb{
+    width: 16px;
+    height: 16px;
+}
+.footerTerms{
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    font-family: "uber";
+
+
+}
+.footerTerms-one{
+    margin-bottom: 16px;
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: normal;
+}
+.below{
+    margin-bottom: 16px;
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: normal;
+}
+.lastDiv{
+    line-height: 20px;
+    font-size: 14px;
+
+}
+.divv,#desktopView{
+    display: none;
+}
+
+/* desktop */
+.des-header-main{
+    z-index: 1;
+    width: 100%;
+    position: absolute;
+    height: 64px;
+
+}
+.des-header-sub{
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 3;
+    width: 100%;
+    margin: 0 auto;
+    border-bottom: 1px solid transparent;
+}
+.des-header{
+    padding: 0px 40px;
+    min-width: 1024px;
+    max-width: 1920px;
+    margin: 0 auto;
+    height: 64px;
+    align-items: center;
+    color: black;
+    display: flex;
+    position: relative;
+
+
+}
+.des-menu{
+    margin-inline-start: -14px;
+    flex: 0;
+}
+.des-menubt{
+    width: 48px;
+    height: 48px;
+    background-color: transparent;
+    border-radius: 50%;
+    line-height: 20px;
+    cursor: pointer;
+    display: inline-flex;
+    border: none;
+    justify-content: center;
+    align-items: center;
+}
+.des-ubere{
+    margin-inline-start: 8px;
+    margin-inline-end: 28px;
+    flex: 0;
+}
+.des-uber-eats{
+    display: block;
+    height: 16px;
+    width: auto;
+
+}
+.nothing{
+    min-width: 250px;
+    align-self: flex-start;
+    flex: 1 1 auto;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    height: 100%;
+
+}
+.des-header-last{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-grow: 0;
+    white-space: nowrap;
+
+}
+.des-get{
+    color: black;
+    gap: 8px;
+    line-height: 16px;   
+    font-weight: 500;
+    font-size: 14px;
+     margin-inline-end: 16px;
+     margin-inline-start: 24px;
+     display: flex;
+     align-items: center;
+     width: 100%;
+     overflow: hidden;
+     white-space: nowrap;
+
+
+}
+.des-login{
+    margin-inline-start: 24px;
+    display: flex;
+
+}
+.des-login-only,.des-sign{
+    margin-right: 16px;
+    background-color: white;
+    padding: 12px;
+    height: 36px;
+    border-radius: 500px;
+    display: inline-flex;
+    justify-content: center;
+    line-height: 16px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1) 0px 4px 4px rgb(0, 0, 0,0.04);
+    align-items: center;
+    font-family: "uber2";
+    font-size: 14px;
+
+}
+.des-sign{
+    background-color: black;
+    color: white;
+    margin-right: 0px;
+}
+.bg{
+    background: center / cover no-repeat url("	https://www.ubereats.com/_static/96444e8b6107fad5.webp");
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+
+}
+.center-word{
+    align-items: center;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    top: 0;
+    display: flex;
+    position: absolute;
+
+}
+.des-center-word{
+    padding: 0 40px;
+    display: block;
+    min-width: 1024px;
+    max-width: 1920px;
+    margin: 0 auto;
+    width: 100%;
+
+
+}
+.des-order{
+    max-width: 60%;
+    margin-bottom: 40px;
+    line-height: 64px;
+    font-size: 52px;
+    font-weight: 700;
+    font-family: "uber3";
+
+}
+.enter-des{
+    display: flex;
+
+}
+
+.enter-des-sub{
+    display: flex;
+    align-items: flex-start;
+    justify-content: left;
+
+}
+.deliv-only{
+    max-width: 540px;
+    flex: 1;
+    position: relative;
+    border-radius: 8px;
+    border: none;
+    line-height: 24px;
+    box-shadow: inset 0px -1px 0px #F3F3F3;
+    padding: 8px 16px;
+    display: flex;
+    background-color: white;
+    font-size: 16px;
+    min-width: 500px;
+
+}
+.deliv-icon{
+    padding: 8px 0;
+    align-items: center;
+    display: flex;
+    flex-shrink: 0;
+}
+.des-input{
+    background-color: white;
+    outline: none;
+    font-size: 16px;
+    border: none;
+    flex: 1;
+}
+.des-input:placeholder-shown{
+    font-family: "uber2";
+    font-size: 16px;
+    line-height: 24px;
+}
+.deliv-now-div{
+    height: 56px;
+    box-shadow: inset 0px -1px 0px #F3F3F3;
+    background-color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+.deliv-now-ico{
+    display: flex;
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+
+}
+.deliv-now-word-main{
+    display: flex;
+    overflow: hidden;
+    flex-grow: 1;
+    align-items: center;
+    justify-content: flex-start;
+
+}
+.deliver-des{
+    line-height: 20px;
+    flex-grow: 1;
+    font-weight: 500;
+    font-size: 16px;
+    display: flex;
+    /* flex-direction: column; */
+}
+.down-arrow{
+    width: 48px;
+    height: 48px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+.search-Here-bt{
+    padding: 12px 16px;
+    width: max-content;
+    min-height: 56px;
+    font-size: 18px;
+    border-radius: 8px;
+    background-color: black;
+    color: white;
+    font-family: "uber2";
+    line-height: 24px;    
+    font-weight: 500;  
+    justify-content: center;
+    align-items: center;    
+    display: flex;   
+    border: none;   
+}
+.below-bg{
+    height: 80px;
+}
+.galleryDiv{
+    margin-bottom: -24px;
+    margin-right: -12px;
+    margin-left: -12px;
+    flex-wrap: nowrap;
+    padding: 0 40px;
+    width: 100%;
+    display: flex;
+
+}
+.gallery-one{
+    padding: 0px 12px;
+    width: 33.33336%;
+    flex: none;
+    margin-bottom: 24px;
+
+
+}
+.gallery-a{
+    margin-bottom: 16px;
+
+}
+.gallery-img{
+    margin-bottom: 8px;
+    background-color: #e8e8e8;
+    padding-top: 55.97%;
+    width: 100%;
+    height: 0;
+    position: relative;
+
+}
+.img1{
+    width: 100%;
+    left: 0;
+    top: 0;
+    position: absolute;
+}
+.main-head2{
+    line-height: 36px;
+    font-size: 28px;
+    font-weight: 700;
+    font-family: "uber3";
+}
+.main-head-sub2{
+    margin-top: 8px;
+    text-decoration: underline;
+    line-height: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+
+}
+.map-div{
+    padding: 0 40px;
+    min-width: 1024px;
+    max-width: 1920px;
+    margin: 0 auto;
+
+}
+.mapHeading-div{
+    align-items: flex-end;
+    justify-content: space-between;
+    display: flex;
+
+}
+
+.cities-wordd2{
+    line-height: 44px;
+    font-weight: 700;
+    font-size: 36px;
+    font-family: "uber3";
+
+}
+.view-all{
+    text-decoration: underline;
+    line-height: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+
+}
+.mapdiv-main{
+    margin: 24px 0px;
+    height: 360px;
+    overflow: hidden;
+    width: 100%;
+    /* height: 100%; */
+}
+.map-img-des{
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
+}
+.map-main-cities{
+    gap: 24px;
+    display: grid;
+    margin-top: 24px;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(6,1fr);
+
+}
+.uber-countri-head{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+
+}
+.uber-coun-heading{
+    line-height: 44px;
+    font-weight: 700;
+    font-size: 36px;
+    font-family: "uber3";
+
+}
+.uber-view-count{
+    text-decoration: underline;
+    line-height: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+
+}
+
+.uber-countries-name-div{
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(8,1fr);
+    gap: 24px;
+    grid-auto-flow: column;
+    margin-top: 24px;
+    display: grid;
+
+}
+.footer-sub{
+    max-width: 1280px;
+    padding: 0 40px;
+    min-width: 1024px;
+    margin: 0 auto;
+
+}
+.footer1,.footer2,.footer3{
+    display: flex;
+}
+.footer1-sub{
+    flex: 2;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+.footer-apps{
+    margin-bottom: 4px;
+    gap: 16px;
+    flex-flow: row wrap;
+    display: flex;
+
+}
+.footer1-sub2{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.socialmedia{
+    display: flex;
+    flex-direction: row;
+}
+._24{
+    width: 24px;
+
+}
+.hq{
+    flex: 1 0 36px;
+}
+.privacyDiv{
+    display: flex;
+}
+.f1{
+    line-height: 20px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    display: flex;
+}
+._40{
+    width: 40px;
+}
+.one{
+    line-height: 20px;
+    font-size: 14px;
+    font-weight: normal;
+    color: black;
+}
+
+
+@media screen and (min-width:425px){
+    .belowDiv{
+        display: none;
+    }
+    .divv{
+        display: flex;
+        margin-inline-start: 24px;
+        gap: 8px;
+        margin-inline-end: 16px;
+    }
+    
+}
+
+
+@media screen and (min-width:1024px) {
+    .deliverAdd{
+        padding: 0px;
+    }
+    
+}
+@media screen and (min-width:1440px) {
+    #mobileView{
+        display: none;
+    }
+    #desktopView{
+        display: block;
+    }
+    #footer{
+        margin-top: 80px;
+        padding: 72px 0px 88px;
+        font-family: "uber";
+    }
+    .footer-uber{
+        margin-bottom: 64px;
+    }
+    .ef{
+        width: auto;
+    }
+
+    
+}
